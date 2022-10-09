@@ -50,7 +50,7 @@ Note: Time is only relevant if you scale in the time axis. In absolute mode, tim
 By notes, we refer to both single notes and rails of any of the four types.   
 We use the following names: `right` (red / pink), `left` (blue / cyan), `single` (one-handed special / green), `both` (hands-together special / yellow / gold)
 
-### Nodes
+### (Rail-)Nodes
 
 While single notes are just one position, rails need multiple positions to be defined. To be easier to work with, both are stored in the exact same format, a 2d array of size `n x 3`, where n is number of nodes (ie 1 for single nodes, or 3 for a rail with start, one intermediate point and end), and the final dimension stores the 3 coordinates (x,y,time)
 
@@ -62,7 +62,7 @@ These are just regular rails with triplets nodes in quick succession (ie 1/64 be
 
 ## Walls
 
-We support all of the current wall types under the following names: `wall_right`, `wall_left`, `angle_right`, `center`, `angle_left`, `crouch`, `square`, triangle`.
+We support all of the current wall types under the following names: `wall_right`, `wall_left`, `angle_right`, `center`, `angle_left`, `crouch`, `square`, `triangle`.
 To be able to use the same functions as notes, walls are also stored as 2d arrays, but always of size `1 x 5`, (n=1, since walls are always single objects), and the final dimension stores the 3 coordinates as well as wall type and rotation (x,y,time,type,rotation).
 
 Technical Note: The game considers the wall positions to be such that a position of x=0, y=0 means the wall is the default position (the one it is in when you click the button to create one), but we use a position that (roughly) corresponds to the point of rotation, which is more intuitive makes movement much simpler.
