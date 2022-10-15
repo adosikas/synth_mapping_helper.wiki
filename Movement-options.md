@@ -81,7 +81,7 @@ Note: a high enough negative value may result in the position being moved *acros
 
 While by default the objects would be moved to the new positions, stacking instead creates a number of copies. This is an extremely powerful tool and can create complex patterns extremely fast.
 
-And it gets even more powerful when used with `--connect-singles` (but that must be done in a following called, since that is a preprocessing operation) to make more flexible rails than `--spiral` would allow.
+And it gets even more powerful when used with `--connect-singles` (but that must be done in a following call, since connecting is a preprocessing operation) to make rails more flexible than `--spiral` would allow.
 
 ### Examples
 * Creates 4 additional copies (so there will be 5 patterns in total), which rotate by 30 degrees and move 1/4 of a beat later per stack (see the following images): `--rotate=30 --offset=0,0,1/4 --stack-count=4`
