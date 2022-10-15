@@ -5,7 +5,7 @@ If you want a different order or run a single operation multiple times, you need
 
 See the [measurement system in the glossary](Glossary#measurement-system) for more details regarding the expected format of parameters.
 
-## Pivot and elative
+## Pivot and relative
 
 `-p<x,y,t>` or `--pivot=<x,y,t>` and `--relative`
 
