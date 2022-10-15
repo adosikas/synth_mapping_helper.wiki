@@ -42,7 +42,7 @@ Note: Scaling time is done relative to start of selection (unless using a pivot/
 
 This option rotates all positions around the center of the grid (unless using a pivot/relative). It will also change the angle of walls to match. Not much else to it.
 
-## Examples
+### Examples
 
 * Rotate 45 degrees counterclockwise: `--rotate=45`
 * Rotate 90 degrees clockwise: `--rotate=-90`
