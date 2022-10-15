@@ -1,0 +1,106 @@
+# Movement options
+
+Note that the order of operation is always as they are listed here, regardless in which order you specify them.
+
+See the [measurement system in the glossary](Glossary#measurement-system) for more details regarding the expected format of parameters.
+
+## Pivot and elative
+
+`-p<x,y,t>` or `--pivot=<x,y,t>` and `--relative`
+
+Usually scaling, rotating and outsetting will be done in respect to the center of grid, ie rotation will be done around it and scaling/outsetting will be away from it or towards it.  
+When you specify a pivot, instead everything will revolve around that point.  
+Note that time coordinate of the pivot is only relevant when you are scaling in time and can usually be 0.
+
+When you specify `--relative`, the outcome depends on the type of object you are using it on:
+
+* For single notes, the operation will have no apparent effect (because how would you move a single note away from itself or rotate it around itself?)
+* For rails, the start of each rail will be used as pivot for the other nodes of that rail.
+* For walls, only rotation will have an effect, rotating the wall around its center (just like you can do in the editor).
+
+## Scaling
+
+`-s<x,y,t>` or `--scale=<x,y,t>`
+
+This option multiplies all coordinates (individually) by the given coordinates. Note that this does not affect the size of the walls, only their positions.
+
+Note: Scaling time is done relative to start of selection (unless using a pivot/relative). On export, the start of the selection is moved to the first element (wall or note) (unless you use `--keep-alignment`).
+
+### Examples
+
+* Increase the size of a pattern by 50% horizontally and vertically: `--scale=1.5,1.5,1`
+* Mirror everything on the X-axis (without swapping note colors): `--scale=-1,1,1`
+* Squish rails flat onto the X-axis: `--scale=0,1,1 --relative`
+* Move everything to the same Y coordinate of `+2`: `--scale=1,0,1 --pivot=1,0,1`
+* Halve length of pattern in time: `--scale=1,1,1/2`
+* Reverse pattern in time: `--scale=1,1,-1`
+
+## Rotate
+
+`-r<degrees>` or `--rotate=<degrees>`
+
+This option rotates all positions around the center of the grid (unless using a pivot/relative). It will also change the angle of walls to match. Not much else to it.
+
+## Examples
+
+* Rotate 45 degrees counterclockwise: `--rotate=45`
+* Rotate 90 degrees clockwise: `--rotate=-90`
+* Rotate 15 degrees counterclockwise around the bottom right corner: `--rotate=45 --pivot=8,-6,0`
+* Rotate rail/wall by 180 degrees around itself: `--rotate=180 --relative`
+
+## Offset
+
+`-o<x,y,t>` or `--offset=<x,y,t>`
+
+Moves everything, in positions and/or time. Also not much to this one. Note that pivot/relative does not affect offsetting.
+
+### Examples
+
+* Move everything up by one grid square: `--offset=0,1,0`
+* Move everything left by half a grid square: `--offset=-1/2,0,0`
+* Move everything 1/4 of a beat later: `--offset=0,0,1/4`
+
+## Outset
+
+`--outset=<distance>`
+
+While offsetting will move by a fixed distance and in a fixed direction for everything, and scaling will change **both** distance and direction to be -*well*- scaled by their position and angle, outsetting will only change the direction, but keep the distance static.
+
+A positive value will move it away from the center (or pivot), while a negative value will move towards it.  
+Note: a high enough negative value may result in the position being moved *across* the pivot and to the other side.
+
+### Examples
+* Move everything half a grid square closer to the center: `--outset=-1/2`
+* Move all rails nodes away by one grid square from the rail start: `--outset=1 --relative`
+* Move all rails nodes away by one grid square from the top center of the grid: `--outset=1 --pivot=0,6,0`
+
+## Stacking
+
+`-c<count>` or `--stack-count=<count>` (also requires offset in time)
+
+While by default the objects would be moved to the new positions, stacking instead creates a number of copies. This is an extremely powerful tool and can create complex patterns extremely fast.
+
+And it gets even more powerful when used with `--connect-singles` (but that must be done in a following called, since that is a preprocessing operation).
+
+### Examples
+* Creates 4 additional copies (so there will be 5 patterns in total), which rotate by 30 degrees and move 1/4 of a beat later per stack (see the following images): `--rotate=30 --offset=0,0,1/4 --stack-count=4`
+
+|Input|Result|
+|---|---|
+|![pre](https://user-images.githubusercontent.com/3721366/196006146-d5798e8f-99f7-4178-a1ec-ef764bfdcd29.png)|![post](https://user-images.githubusercontent.com/3721366/196006149-4e77dd1e-e8d3-486a-9238-68a2518235f3.png)|
+
+## Random Offset
+
+`--random-offset=<min_x>:<max_x>,<min_y>:<max_y>` or `--random-offset=<max_x>,<max_y>`
+
+This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
+This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+### Examples
+* Creates 16 additional copies (so there will be 16 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--offset-random=20,0:5 --offset=0,0,1/4 --stack-count=16`
+
+|Input|Result|
+|---|---|
+|![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
+
+
