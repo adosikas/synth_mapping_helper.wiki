@@ -1,7 +1,7 @@
 # Movement options
 
 Note that the order of operation is always as they are listed here, regardless in which order you specify them.
-If you want a different order, run the tool multiple times, or use multiple lines in a `action.txt` preset file.
+If you want a different order or run a single operation multiple times, you need to run the tool multiple times, or use multiple lines in a `action.txt` preset file.
 
 See the [measurement system in the glossary](Glossary#measurement-system) for more details regarding the expected format of parameters.
 
