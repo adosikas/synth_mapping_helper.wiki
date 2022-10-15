@@ -7,7 +7,8 @@ See the [measurement system in the glossary](Glossary#measurement-system) for mo
 
 ## Pivot and relative
 
-`-p<x,y,t>` or `--pivot=<x,y,t>` and `--relative`
+`-p<x,y,t>` or `--pivot=<x,y,t>`  
+`--relative`
 
 Usually scaling, rotating and outsetting will be done in respect to the center of grid, ie rotation will be done around it and scaling/outsetting will be away from it or towards it.  
 When you specify a pivot, instead everything will revolve around that point.  
@@ -19,6 +20,10 @@ When you specify `--relative`, the outcome depends on the type of object you are
 * For rails, the start of each rail will be used as pivot for the other nodes of that rail.
 * For walls, only rotation will have an effect, rotating the wall around its center (just like you can do in the editor).
 
+Note: When both `--relative` and `--pivot` are specified, relative mode takes precedence and the pivot is ignored.
+
+Technical note: This is implemented as `result = operation(input - pivot) + pivot`
+
 ## Scaling
 
 `-s<x,y,t>` or `--scale=<x,y,t>`
@@ -26,6 +31,8 @@ When you specify `--relative`, the outcome depends on the type of object you are
 This option multiplies all coordinates (individually) by the given coordinates. Note that this does not affect the size of the walls, only their positions.
 
 Note: Scaling time is done relative to start of selection (unless using a pivot/relative). On export, the start of the selection is moved to the first element (wall or note) (unless you use `--keep-alignment`).
+
+Technical note: This is implemented as `result = input * scale`
 
 ### Examples
 
@@ -42,6 +49,8 @@ Note: Scaling time is done relative to start of selection (unless using a pivot/
 
 This option rotates all positions around the center of the grid (unless using a pivot/relative). It will also change the angle of walls to match. Not much else to it.
 
+Technical note: This is implemented as `result = dot_product(input, rotation_matrix(angle))`
+
 ### Examples
 
 * Rotate 45 degrees counterclockwise: `--rotate=45`
@@ -54,6 +63,8 @@ This option rotates all positions around the center of the grid (unless using a 
 `-o<x,y,t>` or `--offset=<x,y,t>`
 
 Moves everything, in positions and/or time. Also not much to this one. Note that pivot/relative does not affect offsetting.
+
+Technical note: This is implemented as `result = input + offset`
 
 ### Examples
 
@@ -70,6 +81,8 @@ While offsetting will move by a fixed distance and in a fixed direction for ever
 A positive value will move it away from the center (or pivot), while a negative value will move towards it.  
 Note: a high enough negative value may result in the position being moved *across* the pivot and to the other side.
 
+Technical note: This is implemented as `result = input + normalize(input) * outset`
+
 ### Examples
 * Move everything half a grid square closer to the center: `--outset=-1/2`
 * Move all rails nodes away by one grid square from the rail start: `--outset=1 --relative`
@@ -82,6 +95,8 @@ Note: a high enough negative value may result in the position being moved *acros
 While by default the objects would be moved to the new positions, stacking instead creates a number of copies. This is an extremely powerful tool and can create complex patterns extremely fast.
 
 And it gets even more powerful when used with `--connect-singles` (but that must be done in a following call, since connecting is a preprocessing operation) to make rails more flexible than `--spiral` would allow.
+
+Technical note: This is implemented as `stacked = do_movement(stacked or initial), add stacked to output` for each stack
 
 ### Examples
 * Creates 4 additional copies (so there will be 5 patterns in total), which rotate by 30 degrees and move 1/4 of a beat later per stack (see the following images): `--rotate=30 --offset=0,0,1/4 --stack-count=4`
@@ -96,6 +111,8 @@ And it gets even more powerful when used with `--connect-singles` (but that must
 
 This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
 This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
 ### Examples
 * Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--offset-random=20,0:5 --offset=0,0,1/4 --stack-count=32`
