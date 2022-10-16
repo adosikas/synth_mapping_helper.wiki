@@ -63,6 +63,7 @@ These are just regular rails with triplets nodes in quick succession (ie 1/64 be
 ## Walls
 
 We support all of the current wall types under the following names: `wall_right`, `wall_left`, `angle_right`, `center`, `angle_left`, `crouch`, `square`, `triangle`.
+
 To be able to use the same functions as notes, walls are also stored as 2d arrays, but always of size `1 x 5`, (n=1, since walls are always single objects), and the final dimension stores the 3 coordinates as well as wall type and rotation (x,y,time,type,rotation).
 
 Technical Note: The game considers the wall positions to be such that a position of x=0, y=0 means the wall is the default position (the one it is in when you click the button to create one), but we use a position that (roughly) corresponds to the point of rotation, which is more intuitive makes movement much simpler.
