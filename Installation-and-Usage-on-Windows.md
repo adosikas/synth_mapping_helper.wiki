@@ -24,7 +24,8 @@ If you are installing Python another way (ie from https://www.python.org/downloa
 
 | Step 2: Extracted helpers | Step 3: Installing | Step 4: Showing help |
 |---|---|---|
-|[![extracted helpers](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)|TODO|[![showing help](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)|
+|[![extracted helpers](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)|[![installation](https://user-images.githubusercontent.com/3721366/196044391-decafd91-9d49-4baa-82b0-f289b01efb13.png)](https://user-images.githubusercontent.com/3721366/196044391-decafd91-9d49-4baa-82b0-f289b01efb13.png)|[![showing help](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)|
+
 
 If you prefer the command line, you can instead just do `pip3 install synth_mapping_helper` to install and `python3 -m synth_mapping_helper.cli -h` to show help. Or run the `.bat` files from the terminal.
 
