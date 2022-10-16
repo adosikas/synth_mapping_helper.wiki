@@ -7,8 +7,8 @@ See the [measurement system in the glossary](Glossary#measurement-system) for mo
 
 ## Pivot and relative
 
-`-p<x,y,t>` or `--pivot=<x,y,t>`  
-`--relative`
+Either: `-p<x,y,t>` / `--pivot=<x,y,t>`  
+Or: `--relative`
 
 Usually scaling, rotating and outsetting will be done in respect to the center of grid, ie rotation will be done around it and scaling/outsetting will be away from it or towards it.  
 When you specify a pivot, instead everything will revolve around that point.  
