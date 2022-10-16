@@ -13,7 +13,7 @@ The easiest way is installing Python 3.10 directly from the Microsoft Store:
 
 If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.9 .
 
-## Installing this tool
+## Installing or updating this tool
 
 1. Go to the [releases page](https://github.com/adosikas/synth_mapping_helper/releases) and download the latest `windows_helpers.zip`
 2. Extract it anywhere convenient (does not matter where) and open the folder.
