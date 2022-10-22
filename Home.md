@@ -1,6 +1,6 @@
 Welcome to the synth_mapping_helper wiki!
 
-See [Installation and Usage on Windows](Installation-and-Usage-on-Windows) to learn how to use this on Windows without using the command line.
+See [Installation and Usage on Windows](Installation-and-Usage-on-Windows) to learn how to use this on Windows (even without having to use the command line).
 
 If you are comfortable with the command line, you just need to install Python 3 (3.9 or later) and run `pip3 install --upgrade synth_mapping_helper`. Then you can run the tool from anywhere via `python3 -m synth_mapping_helper.cli -h`.
 
