@@ -52,7 +52,7 @@ We use the following names: `right` (red / pink), `left` (blue / cyan), `single`
 
 ### (Rail-)Nodes
 
-While single notes are just one position, rails need multiple positions to be defined. To be easier to work with, both are stored in the exact same format, a 2d array of size `n x 3`, where n is number of nodes (ie 1 for single nodes, or 3 for a rail with start, one intermediate point and end), and the final dimension stores the 3 coordinates (x,y,time)
+While single notes are just one position, rails need multiple positions to be defined. To be easier to work with, both are stored in the exact same format, a 2d array of size `n x 3`, where n is number of nodes (ie 1 for single notes, or 3 for a rail with start, one intermediate point and end), and the final dimension stores the 3 coordinates (x,y,time)
 
 ### Spike/Buzz-Rails
 
