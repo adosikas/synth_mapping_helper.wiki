@@ -4,6 +4,8 @@ These operations are done **before** other operations, ie before both [Rail](Rai
 
 Note that the order of operation is always as they are listed here, regardless in which order you specify them. If you want a different order or run a single operation multiple times, you need to run the tool multiple times, or use multiple lines in a action.txt preset file.
 
+All operations support `-f`/`--filter-types` to apply to certain types only.
+
 ## Change BPM
 
 `-b<bpm>` or `--bpm=<bpm>`
