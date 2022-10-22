@@ -4,7 +4,7 @@ These operations are done **before** other operations, ie before both [Rail](Rai
 
 Note that the order of operation is always as they are listed here, regardless in which order you specify them. If you want a different order or run a single operation multiple times, you need to run the tool multiple times, or use multiple lines in a action.txt preset file.
 
-All operations support `-f`/`--filter-types` to apply to certain types only.
+All operations support [filtering options](Miscellaneous-options#filtering) to apply to certain types only.
 
 ## Change BPM
 
@@ -17,11 +17,9 @@ This is useful if you have a song that switches BPM somewhere, so you can map ea
 
 ## Delete Everything Not Matching Filter
 
-`--delete-others`, use with `--filter-types=<wall_or_note_type> <wall_or_note_type> ...` and optionally `--invert-filter`
+`--delete-others`, use with [Filtering options](Miscellaneous-options#filtering)
 
 Instead of ignoring everything not matching the filter, like this tool does by default, this option will instead delete those.
-
-See the Glossary for the [note](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#notes) and [wall](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#walls) type names this tools uses.
 
 ## Connect Single Notes Into Rails
 
