@@ -17,6 +17,7 @@ Note: When You have a multi-step process (ie multiple lines in an action file), 
 ## Filtering
 
 `-f <note_or_wall_type1> <note_or_wall_type2>` or `--filter-types <note_or_wall_type1> <note_or_wall_type2>`  
+and  
 `--invert-filter`
 
 Most operations support this filter and will only affect the given types.
