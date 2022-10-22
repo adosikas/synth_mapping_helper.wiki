@@ -3,6 +3,8 @@
 Note that the order of operation is always as they are listed here, regardless in which order you specify them.
 If you want a different order or run a single operation multiple times, you need to run the tool multiple times, or use multiple lines in a `action.txt` preset file.
 
+All operations support `-f`/`--filter-types` to apply to certain types only.
+
 See the [measurement system in the glossary](Glossary#measurement-system) for more details regarding the expected format of parameters.
 
 ## Pivot and relative
@@ -30,7 +32,7 @@ Technical note: This is implemented as `result = operation(input - pivot) + pivo
 
 This option multiplies all coordinates (individually) by the given coordinates. Note that this does not affect the size of the walls, only their positions.
 
-Note: Scaling time is done relative to start of selection (unless using a pivot/relative). On export, the start of the selection is moved to the first element (wall or note) (unless you use `--keep-alignment`).
+Note: Scaling time is done relative to start of selection (unless using a pivot/relative). On export, the start of the selection is moved to the first element (wall or note) (unless you use the [`--keep-alignment` post-processing option](Pre--and-Post-Processing-Options#keep-selection-alignment)).
 
 Technical note: This is implemented as `result = input * scale`
 
