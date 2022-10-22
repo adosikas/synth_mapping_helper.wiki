@@ -13,7 +13,7 @@ These options are supported in the order they are listed:
 3) [Movement](Movement-Options)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
 
-If you want to execute them in a different order, you must do it in different commands.
+If you want to execute them in a different order, you must do it in different commands (ie different lines in an action file).
 
 There are also [miscellaneous options](Miscellaneous-Options) which do not fit anywhere.
 
