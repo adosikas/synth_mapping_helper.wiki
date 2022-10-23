@@ -9,9 +9,28 @@ See the [Glossary](Glossary) for info on how we handle coordinates and the diffe
 These options are supported in the order they are listed:
 
 1) [Pre-Processing](Pre--and-Post-Processing-Options#pre-processing-options)
+    * [Change BPM](Pre--and-Post-Processing-Options#change-bpm)
+    * [Delete Everything Not Matching Filter](Pre--and-Post-Processing-Options#delete-everything-not-matching-filter)
+    * [Connect Single Notes Into Rails](Pre--and-Post-Processing-Options#connect-single-notes-into-rails)
+    * [Merge Rails](Pre--and-Post-Processing-Options#merge-rails)
+    * [Change Note Type](Pre--and-Post-Processing-Options#change-note-type)
+    * [Change Wall Type](Pre--and-Post-Processing-Options#change-wall-type)
 2) [Rails](Rail-Options)
+    * [Interpolate](Rail-options#interpolate)
+    * [Shorten Rails](Rail-options#shorten-rails)
+    * [Spiral](Rail-options#spiral)
+    * [Spikes](Rail-options#spikes) (aka Buzz-Rails)
 3) [Movement](Movement-Options)
+    * [Scaling](Movement-options#scaling) (also does reversing/mirroring with the right input)
+    * [Rotate](Movement-options#rotate)
+    * [Offset](Movement-options#offset) (aka move/translate)
+    * [Outset](Movement-options#outset)
+    * [Stacking](Movement-options#stacking) (aka cloning/tiling)
+    * [Random Offset](Movement-options#random-offset)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
+    * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
+    * [Convert Rails Into Single Notes](Pre--and-Post-Processing-Options#convert-rails-into-single-notes)
+    * [Keep Selection Alignment](Pre--and-Post-Processing-Options#keep-selection-alignment) (else selection start snaps to first note/wall)
 
 If you want to execute them in a different order, you must do it in different commands (ie different lines in an action file).
 
