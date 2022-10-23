@@ -32,7 +32,7 @@ Technical note: This is implemented as `result = operation(input - pivot) + pivo
 
 This option multiplies all coordinates (individually) by the given coordinates. Note that this does not affect the size of the walls, only their positions.
 
-Note: Scaling time is done relative to start of selection (unless using a pivot/relative). On export, the start of the selection is moved to the first element (wall or note) (unless you use the [`--keep-alignment` post-processing option](Pre--and-Post-Processing-Options#keep-selection-alignment)).
+Note: Scaling time is done relative to start of selection (unless using [pivot/relative](#pivot-and-relative)). On export, the start of the selection is moved to the first element (wall or note) (unless you use the [`--keep-alignment` post-processing option](Pre--and-Post-Processing-Options#keep-selection-alignment)). Note that a scale of 2 means the pattern gets 2x longer, and does not double the speed (You'd use 1/2 for that). If you just want to rescale to a new BPM, use [`--bpm`](Pre--and-Post-Processing-Options#change-bpm)
 
 Technical note: This is implemented as `result = input * scale`
 
@@ -49,7 +49,7 @@ Technical note: This is implemented as `result = input * scale`
 
 `-r<degrees>` or `--rotate=<degrees>`
 
-This option rotates all positions around the center of the grid (unless using a pivot/relative). It will also change the angle of walls to match. Not much else to it.
+This option rotates all positions around the center of the grid (unless using [pivot/relative](#pivot-and-relative)). It will also change the angle of walls to match. Not much else to it.
 
 Technical note: This is implemented as `result = dot_product(input, rotation_matrix(angle))`
 
@@ -80,7 +80,7 @@ Technical note: This is implemented as `result = input + offset`
 
 While offsetting will move by a fixed distance and in a fixed direction for everything, and scaling will change **both** distance and direction to be -*well*- scaled by their position and angle, outsetting will only change the direction, but keep the distance static.
 
-A positive value will move it away from the center (or pivot), while a negative value will move towards it.  
+A positive value will move it away from the center (unless using [pivot/relative](#pivot-and-relative)), while a negative value will move towards it.  
 Note: a high enough negative value may result in the position being moved *across* the pivot and to the other side.
 
 Technical note: This is implemented as `result = input + normalize(input) * outset`
@@ -96,7 +96,7 @@ Technical note: This is implemented as `result = input + normalize(input) * outs
 
 While by default the objects would be moved to the new positions, stacking instead creates a number of copies. This is an extremely powerful tool and can create complex patterns extremely fast.
 
-And it gets even more powerful when used with `--connect-singles` (but that must be done in a following call, since connecting is a preprocessing operation) to make rails more flexible than `--spiral` would allow.
+And it gets even more powerful when used with [`--connect-singles`](Pre--and-Post-Processing-Options#connect-single-notes-into-rails) (but that must be done in a following call, since connecting is a preprocessing operation) to make rails more flexible than `--spiral` would allow.
 
 Technical note: This is implemented as `stacked = do_movement(stacked or initial), add stacked to output` for each stack
 
