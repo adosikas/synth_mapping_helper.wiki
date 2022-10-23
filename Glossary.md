@@ -21,7 +21,7 @@ Technical note: The editor grid is slightly off-center (which is why walls shift
 
 Technical note: The game involves bpm in the time coordinates for some reason. We don't do that.
 
-Technical note: The smallest time interval supported by the game is 1/64. We automatically round to the closest one on export.
+Technical note: The smallest time interval supported by the editor is 1/64. We automatically round to the closest one on export for compatiblity (may result in some inaccuracy when mapping based on 1/3).
 
 ## Angles
 Angles are always specified in degrees, where positive is **counterclockwise**, and negative is clockwise. We consider 0° to be straight to the right (ie 3 o'clock position) and 90° is straight up (12 o'clock).
