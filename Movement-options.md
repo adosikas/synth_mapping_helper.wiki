@@ -32,7 +32,9 @@ Technical note: This is implemented as `result = operation(input - pivot) + pivo
 
 This option multiplies all coordinates (individually) by the given coordinates. Note that this does not affect the size of the walls, only their positions.
 
-Note: Scaling time is done relative to start of selection (unless using [pivot/relative](#pivot-and-relative)). On export, the start of the selection is moved to the first element (wall or note) (unless you use the [`--keep-alignment` post-processing option](Pre--and-Post-Processing-Options#keep-selection-alignment)). Note that a scale of 2 means the pattern gets 2x longer, and does not double the speed (You'd use 1/2 for that). If you just want to rescale to a new BPM, use [`--bpm`](Pre--and-Post-Processing-Options#change-bpm)
+Note: Scaling time is done relative to start of selection (unless using [pivot/relative](#pivot-and-relative)). On export, the start of the selection is moved to the first element (wall or note) (unless you use the [`--keep-alignment` post-processing option](Pre--and-Post-Processing-Options#keep-selection-alignment)). Note that a scale of 2 means the pattern gets 2x longer, and does not double the speed (You'd use 1/2 for that).
+
+If you just want to rescale to a different **BPM**, see [`--bpm`](Pre--and-Post-Processing-Options#change-bpm)
 
 Technical note: This is implemented as `result = input * scale`
 
