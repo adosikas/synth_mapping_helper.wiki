@@ -22,7 +22,7 @@ This option is less useful on its own and mainly for use with `--spiral` and `--
 Note how the first and last part of the output rail (green) follow a straight line between the original nodes (blue)  
 ![interpolate example](https://user-images.githubusercontent.com/3721366/197339789-c9404da1-961c-4d2a-ab46-1e5176dbefbe.png)
 
-## Shorten rails
+## Shorten Rails
 
 `--shorten-rails=<distance>`
 
