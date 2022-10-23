@@ -14,7 +14,7 @@ The following image illustrates the basics of the coordinate system for X and Y,
 Positions consist of three numbers: X, Y and Time
 
 * X: Measured in grid squares from the center, where positive is **right**, and negative is left
-* Y: Measured in grid squares from the center, where positive is **up**, and negative is right
+* Y: Measured in grid squares from the center, where positive is **up**, and negative is down
 * Time: Measured in Measures or Beats, from the **start of the copied selection**.
 
 Technical note: The editor grid is slightly off-center (which is why walls shift slightly up and right when you start dragging them with grid-snap for the first time after creation). We subtract this offset on import and add it back on export for compatibility.
