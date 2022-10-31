@@ -75,6 +75,8 @@ Technical note: This is implemented as `result = input + offset`
 * Move everything up by one grid square: `--offset=0,1,0`
 * Move everything left by half a grid square: `--offset=-1/2,0,0`
 * Move everything 1/4 of a beat later: `--offset=0,0,1/4`
+* Fix certain wall types being lower in the game than they are in the editor: `--filter slides --offset=0,2.1,0 --keep-alignment`  
+(This is included as `export_walls.txt`, along with an undo)
 
 ## Outset
 
