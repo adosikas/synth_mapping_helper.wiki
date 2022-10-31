@@ -26,7 +26,7 @@ These options are supported in the order they are listed:
     * [Offset](Movement-options#offset) (aka move/translate)
     * [Outset](Movement-options#outset)
     * [Stacking](Movement-options#stacking) (aka cloning/tiling)
-    * [Following Rails](Movement-options#following-rails)
+    * [Following Notes](Movement-options#following-notes)
     * [Random Offset](Movement-options#random-offset)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
     * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
