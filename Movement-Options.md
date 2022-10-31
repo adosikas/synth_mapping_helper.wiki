@@ -124,9 +124,9 @@ When stacking, the movement is recalculated for each stacking.
 Note: You likely want to **exclude** the target type/color via [Filtering](Miscellaneous-Options#filtering), ie by doing `--filter=<other_type> --rotate-with=<target_type>` if you want to affect a certain type or `--filter=<target> --invert-filter --rotate-with=<target>` to affect everything *except* the target.
 
 ### Examples
-* Creates 4 additional copies of the center wall(so there will be 5 patterns in total), **offset along** the green single-handed rail and move 1/4 of a beat later per stack (see the following): `--filter=center --offset=0,0,1/4 --stack-count=4 --offset-along=single`  
+* Creates 4 additional copies of the center wall, **offsetting along** the green single-handed rail and move 1/4 of a beat later per stack (see the following): `--filter=center --offset=0,0,1/4 --stack-count=4 --offset-along=single`  
 Note that the walls just shift with the rail, but do not rotate.
-* Creates 4 additional copies of everything that isn't green single-handed (so there will be 5 patterns in total), **rotating with** the green single-handed and move 1/4 of a beat later per stack (see the following): `--filter=single --invert-filter --offset=0,0,1/4 --stack-count=4 --rotate-with=single`  
+* Creates 4 additional copies of everything that isn't green single-handed, **rotating with** the green single-handed rail and move 1/4 of a beat later per stack (see the following): `--filter=single --invert-filter --offset=0,0,1/4 --stack-count=4 --rotate-with=single`  
 Note that the walls both rotate and move in/outward with the rail, aligned to the default pivot (grid center)
 
 |Input|Offsetting along rail|Rotating with rail|
