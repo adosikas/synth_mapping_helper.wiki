@@ -23,6 +23,4 @@ Most operations support this filter and will only affect the given types.
 
 When you specify `--invert-filter`, it will affect everything *except* the given types.
 
-See the Glossary for the [note](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#notes) and [wall](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#walls) type names this tools uses. 
-
-For some operations the order of this filter will also affect the result, ie when converting note types it will affect which note takes precedence when multiple notes would occupy the same time slot.
+See the Glossary for the [note](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#notes) and [wall](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#walls) type names this tools uses. Additionally, the following groups are supported: "notes" (all note types), "walls" (all wall types) and "slides" (all walls except crouch, square triangle).
