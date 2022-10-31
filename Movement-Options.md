@@ -40,7 +40,7 @@ Technical note: This is implemented as `result = input * scale`
 
 ### Examples
 
-* Increase the size of a pattern by 50% horizontally and vertically: `--scale=1.5,1.5,1`
+* Increase the size of a pattern by 50% (=150% or x1.5) horizontally and vertically: `--scale=1.5,150%,1`
 * Mirror everything on the X-axis (without swapping note colors): `--scale=-1,1,1`
 * Squish rails flat onto the X-axis: `--scale=0,1,1 --relative`
 * Move everything to the same Y coordinate of `+2`: `--scale=1,0,1 --pivot=1,0,1`
@@ -109,13 +109,6 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 |---|---|
 |![pre](https://user-images.githubusercontent.com/3721366/196006146-d5798e8f-99f7-4178-a1ec-ef764bfdcd29.png)|![post](https://user-images.githubusercontent.com/3721366/196006149-4e77dd1e-e8d3-486a-9238-68a2518235f3.png)|
 
-## Random Offset
-
-`--random-offset=<min_x>:<max_x>,<min_y>:<max_y>` or `--random-offset=<max_x>,<max_y>`
-
-This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
-This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
-
 Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
 ### Examples
@@ -125,4 +118,31 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 |---|---|
 |![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
 
+## Following Notes
 
+Either `--offset-along=<target note type>` or `--rotate-with=<target note type>` (also requires offset in time)
+
+These option make the movement track existing notes and rails of a target type/color. Both options are mutually exclusive, and `--rotate-with` also respects a pivot. `--relative` is not supported.
+
+This works by looking for a target note at the **start of the selection**, and then again after the time offset. When there is no note or rail node, the position is interpolated if possible. Both positions are used to calculate the movement for **all** moved objects. This complex patterns (e.g. wall art) from becoming distorted.
+
+When stacking, the movement is recalculated for each stacking.
+
+Note: You likely want to **exclude** the target type/color via [Filtering](Miscellaneous-Options#filtering), ie by doing `--filter=<other_type> --rotate-with=<target_type>` if you want to affect a certain type or `--filter=<target> --invert-filter --rotate-with=<target>` to affect everything *except* the target.
+
+### Examples
+* Creates 4 additional copies of the center wall(so there will be 5 patterns in total), **offset along** the green single-handed rail and move 1/4 of a beat later per stack (see the following): `--filter=center --offset=0,0,1/4 --stack-count=4 --offset-along=single`  
+Note that the walls just shift with the rail, but do not rotate.
+* Creates 4 additional copies of everything that isn't green single-handed (so there will be 5 patterns in total), **rotating with** the green single-handed and move 1/4 of a beat later per stack (see the following): `--filter=single --invert-filter --offset=0,0,1/4 --stack-count=4 --rotate-with=single`  
+Note that the walls both rotate and move in/outward with the rail, aligned to the default pivot (grid center)
+
+|Input|Offsetting along rail|Rotating with rail|
+|---|---|---|
+|![input](https://user-images.githubusercontent.com/3721366/198910449-f17dc001-5056-4581-858f-7f723c0fe4e8.png)|![offset](https://user-images.githubusercontent.com/3721366/198910455-506c2f3d-5c01-4a1d-9ccc-be43ee322406.png)|![rotate](https://user-images.githubusercontent.com/3721366/198910457-bf1a21ce-5766-4f6c-9e46-591702c3e502.png)|
+
+## Random Offset
+
+`--random-offset=<min_x>:<max_x>,<min_y>:<max_y>` or `--random-offset=<max_x>,<max_y>`
+
+This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
+This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
