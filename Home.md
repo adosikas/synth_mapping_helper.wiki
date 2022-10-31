@@ -24,6 +24,7 @@ These options are supported in the order they are listed:
     * [Scaling](Movement-options#scaling) (also does reversing/mirroring with the right input)
     * [Rotate](Movement-options#rotate)
     * [Offset](Movement-options#offset) (aka move/translate)
+        * Can also be used to fix the positions of walls being different between editor and game
     * [Outset](Movement-options#outset)
     * [Stacking](Movement-options#stacking) (aka cloning/tiling)
     * [Following Notes](Movement-options#following-notes)
