@@ -26,6 +26,7 @@ These options are supported in the order they are listed:
     * [Offset](Movement-options#offset) (aka move/translate)
     * [Outset](Movement-options#outset)
     * [Stacking](Movement-options#stacking) (aka cloning/tiling)
+    * [Following Rails](Movement-options#following-rails)
     * [Random Offset](Movement-options#random-offset)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
     * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
@@ -39,4 +40,4 @@ There are also [miscellaneous options](Miscellaneous-Options) which do not fit a
 * [Use Original JSON](Miscellaneous-Options#use-original-json) (so you don't have to undo/copy again for trying different parameters)
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
 
-Note that this wiki may be incomplete (Last updated for Version 0.7.2), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 0.8.0), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
