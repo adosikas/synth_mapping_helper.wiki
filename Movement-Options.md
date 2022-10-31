@@ -111,13 +111,6 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 
 Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
-### Examples
-* Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--offset-random=20,0:5 --offset=0,0,1/4 --stack-count=32`
-
-|Input|Result|
-|---|---|
-|![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
-
 ## Following Notes
 
 Either `--offset-along=<target note type>` or `--rotate-with=<target note type>` (also requires offset in time)
@@ -146,3 +139,11 @@ Note that the walls both rotate and move in/outward with the rail, aligned to th
 
 This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
 This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+### Examples
+* Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--offset-random=20,0:5 --offset=0,0,1/4 --stack-count=32`
+
+|Input|Result|
+|---|---|
+|![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
+
