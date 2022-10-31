@@ -117,7 +117,8 @@ Either `--offset-along=<target note type>` or `--rotate-with=<target note type>`
 
 These option make the movement track existing notes and rails of a target type/color. Both options are mutually exclusive, and `--rotate-with` also respects a pivot. `--relative` is not supported.
 
-This works by looking for a target note at the **start of the selection**, and then again after the time offset. When there is no note or rail node, the position is interpolated if possible. Both positions are used to calculate the movement for **all** moved objects. This complex patterns (e.g. wall art) from becoming distorted.
+This works by looking for a target note at the **start of the selection**, and then again after the time offset.  
+When there is no note or rail node for the second, the position is interpolated if possible. Both positions are used to calculate the movement for **all** moved objects. This complex patterns (e.g. wall art) from becoming distorted.
 
 When stacking, the movement is recalculated for each stacking.
 
