@@ -18,7 +18,7 @@ Usually scaling, rotating and outsetting will be done in respect to the center o
 When you specify a pivot, instead everything will revolve around that point.  
 Note that time coordinate of the pivot is only relevant when you are scaling in time and can usually be 0.
 
-When using `--note-pivot`, before any operations are applied the pivot position is set to the **first** note of the given [note type](Glossary#notes).
+When using `--note-pivot`, **before any operations are applied** the pivot position is set to the **first** note of the given [note type](Glossary#notes).
 
 When you specify `--relative`, the outcome depends on the type of object you are using it on:
 
