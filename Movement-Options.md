@@ -22,7 +22,7 @@ When using `--note-pivot`, **before any operations are applied** the pivot posit
 
 When you specify `--relative`, the outcome depends on the type of object you are using it on:
 
-* For single notes, the only operation that has an apparent effect is **offset*
+* For single notes, the only operation that has an apparent effect is **offset**.  
   Because how would you move a single note away from itself or rotate it around itself?
 * For rails, the start of each rail will be used as pivot for the other nodes of that rail.
 * For walls:
