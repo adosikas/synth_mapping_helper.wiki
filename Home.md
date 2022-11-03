@@ -21,7 +21,7 @@ These options are supported in the order they are listed:
 2) [Rails](Rail-Options)
     * [Interpolate](Rail-options#interpolate)
     * [Shorten Rails](Rail-options#shorten-rails)
-    * [Spiral](Rail-options#spiral)
+    * [Spiral](Rail-options#spiral) (and zigzags)
     * [Spikes](Rail-options#spikes) (aka Buzz-Rails)
 3) [Movement](Movement-Options)
     * [Scaling](Movement-options#scaling) (also does reversing/mirroring with the right input)
@@ -30,7 +30,7 @@ These options are supported in the order they are listed:
         * Can also be used to fix the positions of walls being different between editor and game
     * [Outset](Movement-options#outset)
     * [Stacking](Movement-options#stacking) (aka cloning/tiling)
-    * [Following Notes](Movement-options#following-notes)
+    * [Following Notes](Movement-options#following-notes) (eg. stacking wall art along to the notes/rails)
     * [Random Offset](Movement-options#random-offset)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
     * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
