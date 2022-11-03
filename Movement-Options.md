@@ -30,9 +30,9 @@ When you specify `--relative`, the outcome depends on the type of object you are
   * **rotation** will rotate the wall around its center (just like you can do in the editor)
   * **offset** will be relative to the wall rotation (ie offset of `1,0,0` will move the wall in the direction that "right" would be when the wall is upright).
 
-(relative mode will wreck your )
+(relative mode is mostly useful for single objects, it will wreck complex patterns since each object is treated individually)
 
-Technical note: This is (generally) implemented as `result = operation(input - pivot) + pivot`
+Technical note: Pivot operations are implemented as `result = operation(input - pivot) + pivot`
 
 ## Scaling
 
