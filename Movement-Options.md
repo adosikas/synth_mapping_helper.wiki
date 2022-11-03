@@ -22,12 +22,15 @@ When using `--note-pivot`, **before any operations are applied** the pivot posit
 
 When you specify `--relative`, the outcome depends on the type of object you are using it on:
 
-* For single notes, the operation will have no apparent effect (because how would you move a single note away from itself or rotate it around itself?)
+* For single notes, the only operation that has an apparent effect is **offset*
+  Because how would you move a single note away from itself or rotate it around itself?
 * For rails, the start of each rail will be used as pivot for the other nodes of that rail.
 * For walls:
-  * **scale** / **outset** will have no effect (as with single notes above)
+  * **scale** / **outset** will have no effect (just as with single notes above)
   * **rotation** will rotate the wall around its center (just like you can do in the editor)
   * **offset** will be relative to the wall rotation (ie offset of `1,0,0` will move the wall in the direction that "right" would be when the wall is upright).
+
+(relative mode will wreck your )
 
 Technical note: This is (generally) implemented as `result = operation(input - pivot) + pivot`
 
