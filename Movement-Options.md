@@ -9,22 +9,27 @@ See the [measurement system in the glossary](Glossary#measurement-system) for mo
 
 ## Pivot and relative
 
-Either: `-p<x,y,t>` / `--pivot=<x,y,t>`  
-Or: `--relative`
+**One** of the following: (mutually exclusive)
+* `-p<x,y,t>` / `--pivot=<x,y,t>`  
+* `--note-pivot=<note_type>`  
+* `--relative`  
 
 Usually scaling, rotating and outsetting will be done in respect to the center of grid, ie rotation will be done around it and scaling/outsetting will be away from it or towards it.  
 When you specify a pivot, instead everything will revolve around that point.  
 Note that time coordinate of the pivot is only relevant when you are scaling in time and can usually be 0.
 
+When using `--note-pivot`, before any operations are applied the pivot position is set to the **first** note of the given [note type](Glossary#notes).
+
 When you specify `--relative`, the outcome depends on the type of object you are using it on:
 
 * For single notes, the operation will have no apparent effect (because how would you move a single note away from itself or rotate it around itself?)
 * For rails, the start of each rail will be used as pivot for the other nodes of that rail.
-* For walls, only rotation will have an effect, rotating the wall around its center (just like you can do in the editor).
+* For walls:
+  * **scale** / **outset** will have no effect (as with single notes above)
+  * **rotation** will rotate the wall around its center (just like you can do in the editor)
+  * **offset** will be relative to the wall rotation (ie offset of `1,0,0` will move the wall in the direction that "right" would be when the wall is upright).
 
-Note: When both `--relative` and `--pivot` are specified, relative mode takes precedence and the pivot is ignored.
-
-Technical note: This is implemented as `result = operation(input - pivot) + pivot`
+Technical note: This is (generally) implemented as `result = operation(input - pivot) + pivot`
 
 ## Scaling
 
