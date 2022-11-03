@@ -6,6 +6,9 @@ If you are comfortable with the command line, you just need to install Python 3 
 
 See the [Glossary](Glossary) for info on how we handle coordinates and the different game objects.
 
+I recommend you look at all pages at least briefly, there are *a lot* of options and most are too complex to explain sufficiently in a single line.  
+Also you may want to try out features on a dedicated test map first, as undo in the editor works *most* of the time, but not *every* time.
+
 These options are supported in the order they are listed:
 
 1) [Pre-Processing](Pre--and-Post-Processing-Options#pre-processing-options)
