@@ -44,4 +44,4 @@ There are also [miscellaneous options](Miscellaneous-Options) which do not fit a
 * [Use Original JSON](Miscellaneous-Options#use-original-json) (so you don't have to undo/copy again for trying different parameters)
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
 
-Note that this wiki may be incomplete (Last updated for Version 0.8.2), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 0.9.0), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
