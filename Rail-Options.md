@@ -9,25 +9,34 @@ See the [measurement system in the glossary](Glossary#measurement-system) for mo
 
 ## Interpolate
 
-`--interpolate=<segment interval>`
+Either `--interpolate=<segment interval>`  
+Or: `--interpolate-linear=<segment interval>`
 
-Places intermediate notes along the rail with the given spacing. The new positions use linear interpolation (ie along a straight line) and replace the original nodes.  
-If you want the output to follow the original curvature of the rail more closely, you need to place additional nodes in the editor first.
+Places intermediate notes along the rail with the given spacing, which replaces the current nodes
+
+Regular `--interpolate` places the nodes along a spline that roughly matches the rail shape. In the future this may follow the rail more closely.
+
+With `--interpolate-linear` the positions are placed along straight lines connecting the existing nodes. 
 
 This option is less useful on its own and mainly for use with `--spiral` and `--spikes`.
 
 ### Example
 
-* Place nodes every 1/5 of a measure: `--interpolate=1/5`  
-Note how the first and last part of the output rail (green) follow a straight line between the original nodes (blue)  
-![interpolate example](https://user-images.githubusercontent.com/3721366/197339789-c9404da1-961c-4d2a-ab46-1e5176dbefbe.png)
+* Place nodes every 1/64 of a measure: `--interpolate=1/64`  
+The first 1/64 of the green rail was removed for visibility. Note that there are larger difference with sharper curves.
+* Place nodes every 1/5 of a measure: `--interpolate-linear=1/5`  
+Note how the first and last part of the output rail (green) follow a straight line between the original nodes (blue)
+
+|Spline|Linear|
+|---|---|
+|![spline example](https://user-images.githubusercontent.com/3721366/200150124-92fd9742-6659-4852-bf4a-232d3e2c30f6.png)|![linear example](https://user-images.githubusercontent.com/3721366/197339789-c9404da1-961c-4d2a-ab46-1e5176dbefbe.png)|
 
 ## Shorten Rails
 
 `--shorten-rails=<distance>`
 
 Removes the given distance from the end of rails. When the distance is negative, it will instead remove from the start of the rail (you may also want to use `--keep-alignment` to avoid moving the whole selection forward).  
-The position will be interpolated linearly between the closest nodes, when there isn't one already.
+The position will be interpolated between the closest nodes, when there isn't one already.
 
 ### Examples
 
