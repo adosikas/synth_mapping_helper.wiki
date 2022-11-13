@@ -17,6 +17,7 @@ These options are supported in the order they are listed:
     * [Connect Single Notes Into Rails](Pre--and-Post-Processing-Options#connect-single-notes-into-rails)
     * [Merge Rails](Pre--and-Post-Processing-Options#merge-rails)
     * [Change Note Type](Pre--and-Post-Processing-Options#change-note-type)
+    * [Swap Hands](Pre--and-Post-Processing-Options#swap-hands)
     * [Change Wall Type](Pre--and-Post-Processing-Options#change-wall-type)
 2) [Rails](Rail-Options)
     * [Interpolate](Rail-options#interpolate)
