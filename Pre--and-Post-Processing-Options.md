@@ -50,6 +50,12 @@ Changes all notes to the given type, see the glossary for the [note type names](
 When you specify multiple types, it cycles through them over and over, allowing you to make rainbows. Ie `-n left single right single` will result in `left single right single left single right single ...`.  
 Note that this cycle happens independently for each *input* color, so if you have 3 left handed notes followed by three right handed notes, it would result in `left single right - left single right` instead of `left single right - single left single` which 6 notes of the same color would produce.
 
+## Swap Hands
+
+`--swap-hands` (not affected by filter)
+
+Swaps notes of left and right hand. Note that this does not mirror the notes, add [`--scale=-1,1,1`](Movement-options#scaling) if you want that.
+
 ## Change Wall Type
 
 `-w <wall_type>` or `--change-walls <wall_type>` or multiple types: `--change-walls <wall_type1> <wall_type2> ...`
