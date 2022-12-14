@@ -8,9 +8,9 @@ Options that do not fit anywhere else.
 
 By default the tool will modify the clipboard data, so when you want to test several variants of the same operation, you would have to undo the paste in the editor and copy the original pattern again.
 
-By specifying `--use-original`, the tool will instead load the "backup" it created before the first operation. This is passed along in the JSON and will be kept no matter how many operations you apply to the clipboard. The editor will simply ignore the extra data.
+By specifying `--use-original`, the tool will instead load the "backup" it created before the first operation. This is passed along in the JSON and will be kept no matter how many operations you apply to the clipboard. The editor will simply ignore the backup, so copying something from the editor will not contain the backup (so it resets the starting point).
 
-This way you can just copy the pattern once, and then keep running the tool with `--use-original`, so you can paste, modify parameters, paste, modify, ... without having to undo or copy again.
+This way you can just copy the pattern once from the editor, and then keep running the tool with `--use-original`, so you can paste, modify parameters, paste, modify, ... without having to undo or copy again.
 
 Note: When You have a multi-step process (ie multiple lines in an action file), only add `--use-original` to the first one. Else it reload the backup, discarding the changed made by the previous steps.
 
