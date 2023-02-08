@@ -64,7 +64,7 @@ Note that the input rail (blue) is 1 measure long and with interpolate has 9 nod
 Note that the input rail (blue) is 1 measure long and with interpolate has 9 nodes, with 16 nodes per rot, this results in an even 180 degrees  
 ![slow spiral example](https://user-images.githubusercontent.com/3721366/197341219-5cda5206-68da-416f-9c91-1d6a2b68a189.png)
 * Generate a rotating zigzag along a rail, starting on the left: `--interpolate=1/16 --spiral=1.9 --start-angle=180`  
-Note how the zigzag slowly rotates counterclockwise, since just below 2 nodes would be needed for each full rotation.
+Note how the zigzag slowly rotates counterclockwise, since just below 2 nodes would be needed for each full rotation.  
 ![zigzag example](https://user-images.githubusercontent.com/3721366/197342258-c5f6c2ae-22f5-4179-a12e-96be3496fb86.png)
 
 ## Spikes
