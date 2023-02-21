@@ -1,5 +1,16 @@
 This page describes terms and concepts used by this tool
 
+# Parameter parsing
+The following formats for inputs are accepted (and identical):
+
+* Decimal: `1.5`
+* Fractions: `3/2` and `"1 1/2"` (requires quotes as it contains a space)
+* Percentage: `150%`
+
+Additionally for time values (ie in offset or interpolate), the following format are detected and will be converted into beats:
+* Seconds `<SS>s`: `0.050s` / `1/20s`
+* Minute & Second `<MM>:<SS>`: `1:20.250` -> 1 min, 20 s, 250 ms -> 80.25s
+
 # Measurement system
 
 To simplify operation, this tool converts the input data into a format that is both easy to apply operations too, and also (hopefully) easy to understand for everyone.
