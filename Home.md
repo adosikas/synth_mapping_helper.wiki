@@ -9,7 +9,7 @@ See the [Glossary](Glossary) for info on how we handle coordinates and the diffe
 I recommend you look at all pages at least briefly, there are *a lot* of options and most are too complex to explain sufficiently in a single line.  
 Also you may want to try out features on a dedicated test map first, as undo in the editor works *most* of the time, but not *every* time.
 
-These options are supported in the order they are listed:
+These options are supported **in the order they are listed** (alternative below):
 
 1) [Pre-Processing](Pre--and-Post-Processing-Options#pre-processing-options)
     * [Change BPM](Pre--and-Post-Processing-Options#change-bpm)
@@ -38,7 +38,7 @@ These options are supported in the order they are listed:
     * [Convert Rails Into Single Notes](Pre--and-Post-Processing-Options#convert-rails-into-single-notes)
     * [Keep Selection Alignment](Pre--and-Post-Processing-Options#keep-selection-alignment) (else selection start snaps to first note/wall)
 
-If you want to execute them in a different order, you must do it in different commands (ie different lines in an action file).
+If you want to execute them in a **different order**, you must do it in different commands (ie different lines in an action file).
 
 There are also [miscellaneous options](Miscellaneous-Options) which do not fit anywhere:
 
