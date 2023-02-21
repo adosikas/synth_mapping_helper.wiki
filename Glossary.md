@@ -1,7 +1,7 @@
 This page describes terms and concepts used by this tool
 
 # Parameter parsing
-The following formats are accepted for most inputs:
+The following formats for numbers are accepted for most inputs:
 
 * Decimal: `1.5`
 * Fractions: `3/2` and `"1 1/2"` (requires quotes as it contains a space)
