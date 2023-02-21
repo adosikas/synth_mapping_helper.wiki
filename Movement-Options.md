@@ -119,8 +119,6 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 |---|---|
 |![pre](https://user-images.githubusercontent.com/3721366/196006146-d5798e8f-99f7-4178-a1ec-ef764bfdcd29.png)|![post](https://user-images.githubusercontent.com/3721366/196006149-4e77dd1e-e8d3-486a-9238-68a2518235f3.png)|
 
-Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
-
 ## Following Notes
 
 Either `--offset-along=<target note type>` or `--rotate-with=<target note type>` (also requires offset in time)
@@ -128,7 +126,7 @@ Either `--offset-along=<target note type>` or `--rotate-with=<target note type>`
 These option make the movement track existing notes and rails of a target type/color. Both options are mutually exclusive, and `--rotate-with` also respects a pivot. `--relative` is not supported.
 
 This works by looking for a target note at the **start of the selection**, and then again after the time offset.  
-When there is no note or rail node for the second, the position is interpolated if possible. Both positions are used to calculate the movement for **all** moved objects. This complex patterns (e.g. wall art) from becoming distorted.
+When there is no note or rail node for the second, the position is interpolated if possible. Both positions are used to calculate the movement for **all** moved objects. This complex patterns (e.g. wall art) from becoming distorted, but may look weird if you stack objects that are not aligned to the start of the section.
 
 When stacking, the movement is recalculated for each stacking.
 
@@ -150,6 +148,8 @@ Note that the walls both rotate and move in/outward with the rail, aligned to th
 
 This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
 This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
 ### Examples
 * Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--random-offset=20,0:5 --offset=0,0,1/4 --stack-count=32`
