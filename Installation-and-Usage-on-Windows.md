@@ -46,7 +46,10 @@ If an error occurs the window will stay open. If you get an error you do not und
 
 You can run `show_help.bat` or look at other pages on this wiki (currently just for [Movement](Movement-options)) to learn more about what options you can use to make your own action files or edit the existing ones.
 
-Action files may contain multiple lines if you want to chain multiple operations together in a specific order rather than the default order.
+Action files may contain multiple lines if you want to chain multiple operations together in a specific order rather than the default order:
+By default, the order of operation is **fixed** and as listed on the wiki pages and the footer, ie preprocessing first, then spiral, then stacking, then postprocessing.  
+If you want a different order, have the operations in multiple lines, which will be executed in-order, top-to-bottom
+
 
 Feel free to share actions that you think other mappers could find useful.
 
