@@ -18,6 +18,8 @@ You can use the three radio-buttons to select the data you want to look at. The 
 
 You press the Drag or Zoom buttons (in my screenshot they are at the top, but they may also be at the bottom of the window), to get a closer look at parts of the plot. Note that the time axis is linked between all plots.
 
+In addition to the "obvious" left mouse button, the right mouse button also works in both modes, but the behavior is hard to describe in text - I recommend just trying it out yourself.
+
 You can use the Home button to zoom out again.
 
 # Notes Tab
