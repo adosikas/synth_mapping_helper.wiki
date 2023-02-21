@@ -1,4 +1,4 @@
-**Quick Links:** [Home](Home) | [Installation](Installation-and-Usage-on-Windows) | [Glossary](Glossary) 
+**Quick Links:** [Home](Home) | [Installation](Installation-and-Usage-on-Windows) | [Glossary](Glossary) | [Companion](Companion) 
 ### Options (in order of operation)
 1) **Pre-Processing**: [Change BPM](Pre--and-Post-Processing-Options#change-bpm), [Delete Everything Not Matching Filter](Pre--and-Post-Processing-Options#delete-everything-not-matching-filter), [Connect Single Notes Into Rails](Pre--and-Post-Processing-Options#connect-single-notes-into-rails), [Merge Rails](Pre--and-Post-Processing-Options#merge-rails), [Change Note Type](Pre--and-Post-Processing-Options#change-note-type), [Swap Hands](Pre--and-Post-Processing-Options#swap-hands), [Change Wall Type](Pre--and-Post-Processing-Options#change-wall-type)
 2) **Rails**: [Interpolate](Rail-options#interpolate), [Shorten Rails](Rail-options#shorten-rails), [Spiral](Rail-options#spiral),  [Spikes](Rail-options#spikes)
