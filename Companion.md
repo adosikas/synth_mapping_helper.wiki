@@ -70,8 +70,8 @@ Pressing **Finalize and then Output** will create a `output.synth` file where th
 Finalizing has the following effects:
 
 * The walls are moved such that they appear in the game like they appear in the editor
-* A "#smh_finalized" bookmark is added at the start such that finalized maps can be recognized.
+* A "#smh_finalized" bookmark is added at the start such that finalized maps can be recognized in the editor and by the companion.
 
 > Note: If you have any additional ideas on what would make sense here, feel free to [create an Issue](https://github.com/adosikas/synth_mapping_helper/issues/new).
 
-You *can* also "UnFinalize" maps if you want to undo the above and them further (the button will change text to reflect the detected state), but I recommend instead keeping the original (before finalizing) around and continuing from there.
+You *can* also "UnFinalize" maps if you want to undo the above and work on them them further (the button will change text to reflect the detected state), but instead I recommend **keeping the original** (before finalizing) around and continuing from there.
