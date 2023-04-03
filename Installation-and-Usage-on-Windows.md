@@ -18,14 +18,15 @@ If you are installing Python another way (ie from https://www.python.org/downloa
 1. Go to the [releases page](https://github.com/adosikas/synth_mapping_helper/releases) and download the latest `windows_helpers.zip`
 2. Extract it anywhere convenient (does not matter where) and open the folder.
 3. Double click `install.bat` to install the latest version of this tool and all required libraries
-  A black console window will open briefly while it is downloading and installing everything
-4. Double click `show_help.bat` to test that everything installed correctly
-  A black console window will open which will detail all supported command line arguments. You may need to scroll around to read everything, or make the window larger.
+4. Windows now may warn you about files from untrusted sources. Feel free to open the file with a text editor to ensure it doesn't contain anything malicious, then click on "**More Info**" to show the "**Run anyway**" button.
+  This should happen once for every `.bat` file.
+5. A black console window will open briefly while it is downloading and installing everything
+6. Double click `show_help.bat` to test that everything installed correctly. (The warning may show up again)
+  A black console window will open which will detail all supported command line arguments. You may need to scroll around to read everything, or make the window larger. Alternatively you can use the footer below to look at the options on this wiki, which includes examples.
 
 | Step 2: Extracted helpers | Step 3: Installing | Step 4: Showing help |
 |---|---|---|
 |[![extracted helpers](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)](https://user-images.githubusercontent.com/3721366/196035898-0ae5546a-5bd0-4790-bc49-b100986a528e.png)|[![installation](https://user-images.githubusercontent.com/3721366/196044391-decafd91-9d49-4baa-82b0-f289b01efb13.png)](https://user-images.githubusercontent.com/3721366/196044391-decafd91-9d49-4baa-82b0-f289b01efb13.png)|[![showing help](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)](https://user-images.githubusercontent.com/3721366/196035976-c3aa565e-611a-4baa-857d-355fa0bebff2.png)|
-
 
 If you prefer the command line, you can instead just do `pip3 install --upgrade synth_mapping_helper` to install/update and `python3 -m synth_mapping_helper.cli -h` to show help. Or run the `.bat` files from the terminal.
 
@@ -40,7 +41,7 @@ Here is how it looks for me:
 4. A black console window will flash open very briefly if everything worked correctly.  
 If an error occurs the window will stay open. If you get an error you do not understand, feel free to report it by making a [new issue](https://github.com/adosikas/synth_mapping_helper/issues)
 5. Switch back to the editor and paste the - now spiky - rail with CTRL-V
-6. Edit the `spikify.txt` to adjust the shape and spikyness of the rail
+6. Edit the `spikify.txt` to adjust the shape and spikyness of the rail. See [here](Rail-Options#spikes) for details on `--spikes`.
 
 # Advanced Usage
 
