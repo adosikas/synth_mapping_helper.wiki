@@ -60,9 +60,15 @@ Swaps notes of left and right hand. Note that this does not mirror the notes, ad
 
 `-w <wall_type>` or `--change-walls <wall_type>` or multiple types: `--change-walls <wall_type1> <wall_type2> ...`
 
-Changes all walls to the given type, see the glossary for the [wall type names](Glossary#walls this tools uses.
+Changes all walls to the given type, see the glossary for the [wall type names](Glossary#walls) this tools uses.
 
 When you specify multiple types, it cycles through them over and over, allowing you to make repeating patterns. Ie `-n wall_left center wall_right center` will result in `wall_left center wall_right center wall_left center wall_right center ...`.
+
+## Spawn Objects
+
+`--spawn <type>` and optionally `--spawn-location=x,y,t` (defaults to 0,0,0)
+
+Creates a note/wall of the given type. See [Game Objects](Glossary#game-objects) for available note/wall types.
 
 ---
 
