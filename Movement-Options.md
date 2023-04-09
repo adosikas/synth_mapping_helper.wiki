@@ -187,7 +187,7 @@ The following modes are supported:
 
 * Continue the pattern for a full beat: `--autostack <mode> --stack-duration=1`
 
-|<input>|`OFFSET`|`SPIRAL`|`OUTSET`|`SCALE`|
+|_Input_|`OFFSET`|`SPIRAL`|`OUTSET`|`SCALE`|
 |---|---|---|---|---|
 |![input](https://user-images.githubusercontent.com/3721366/230789295-73495226-0eef-4a36-b2f4-f3c1b82fe042.png)|![OFFSET](https://user-images.githubusercontent.com/3721366/230789279-dfb1f314-2342-4654-bc51-f634c9c2f1a2.png)|![SPIRAL](https://user-images.githubusercontent.com/3721366/230789243-71f5ce83-6ab0-4074-bdab-308db27bcd1d.png)|![OUTSET](https://user-images.githubusercontent.com/3721366/230789198-fd8880d7-f502-46ad-92a1-65d68cb806e0.png)|![SCALE](https://user-images.githubusercontent.com/3721366/230789222-1ab3a144-38b2-4b7b-88b5-9af856d8bebb.png)|
 
