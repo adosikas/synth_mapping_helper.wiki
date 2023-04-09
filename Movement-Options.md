@@ -174,14 +174,18 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 
 `--autostack` or `--autostack=<mode>`
 
-Instead of manually specifying offset, rotation, etc, you can let the tool determine this by itself based on the first pair of objects in the selection (before filtering).  
+Instead of manually specifying offset, rotation, etc, you can let the tool determine this by itself based on the first pair of objects in the selection (before filtering). Values that are not calculated can also be specified manually if you are feeling fancy (may result in weird results tho).
 
 The following modes are supported:
 
-* `OFFSET` (default): this just looks at the positions and continues in a straight line, leading to linear patterns
-* `SPIRAL` (only possible if the detected pair is walls): Attempts to find a pivot point such that wall rotation lines up with position rotation. This typically leads to spiral patterns
-* `OUTSET`: instead of looking at absolute position, this looks at distance and direction from center (or pivot) and continues that, typically leading to cylindrical and conic patterns
-* `SCALE`: similar to `OUTSET`, but instead of using the absolute change in distance, uses the relative change. This results in exponentially expanding funnels, so avoid using with large changes
+* `OFFSET` (default): this just looks at the positions and continues in a straight line, leading to linear patterns.  
+  Calculates: offset, wall-rotate
+* `SPIRAL` (only possible if the detected pair is walls): Attempts to find a pivot point such that wall rotation lines up with position rotation. This typically leads to perfectly cylindrical spiral patterns.  
+  Calculates: offset, pivot, rotation
+* `OUTSET`: instead of looking at absolute position, this looks at distance and direction from center (or pivot) and continues that, typically leading to conical patterns (ie *expanding* spirals).  
+  Calculates: offset, outset, rotate, wall-rotate
+* `SCALE`: similar to `OUTSET`, but instead of using the absolute change in distance, uses the relative change. This results in exponentially expanding funnels, so avoid using with large changes.  
+  Calculates: offset, scale, wall-rotate
 
 ### Examples
 
