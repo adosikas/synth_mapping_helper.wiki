@@ -2,6 +2,13 @@
 
 Options that do not fit anywhere else.
 
+## Start with empty data
+
+`-E <bpm>` / `--start-empty=<bpm>`
+
+Instead of reading from the clipboard, this just creates a empty dataset. Note that BPM is required.  
+Made for use this with [`--spawn`](Pre--and-Post-Processing-Options#spawn-object).
+
 ## Use Original JSON
 
 `--use-original`
@@ -25,3 +32,11 @@ When you specify `--invert-filter`, it will affect everything *except* the given
 
 See the Glossary for the [note](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#notes) and [wall](https://github.com/adosikas/synth_mapping_helper/wiki/Glossary#walls) type names this tools uses.  
 Additionally, the following groups are supported: "notes" (all note types), "walls" (all wall types) and "slides" (all walls except crouch, square and triangle).
+
+## Mirror operations for left hand
+
+`--mirror-left`
+
+This mirrors most operations for the left hand, including movement, stacking, spirals and spikes. Use this when you have a symmetrical input, ie parallel rails.
+
+Note that this only mirrors for left handed notes. Right hand, specials and walls (even "left" walls) will work as usual.
