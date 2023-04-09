@@ -68,7 +68,10 @@ When you specify multiple types, it cycles through them over and over, allowing 
 
 `--spawn <type>` and optionally `--spawn-location=x,y,t` (defaults to 0,0,0)
 
-Creates a note/wall of the given type. See [Game Objects](Glossary#game-objects) for available note/wall types.
+Creates a note/wall of the given type. See [Game Objects](Glossary#game-objects) for available note/wall types.  
+You can only create a single object per call, if you need multiple objects you have to run multiple commands (ie multiple lines in a preset file), or use stacking.
+
+Note: You can [start with empty data](Miscellaneous-options#start-with-empty-data) and use this to create a deterministic input.
 
 ---
 
