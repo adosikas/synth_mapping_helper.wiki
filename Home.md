@@ -19,6 +19,7 @@ These options are supported **in the order they are listed** (alternative below)
     * [Change Note Type](Pre--and-Post-Processing-Options#change-note-type)
     * [Swap Hands](Pre--and-Post-Processing-Options#swap-hands)
     * [Change Wall Type](Pre--and-Post-Processing-Options#change-wall-type)
+    * [Spawn object](Pre--and-Post-Processing-Options#spawn-object)
 2) [Rails](Rail-Options)
     * [Interpolate](Rail-options#interpolate)
     * [Shorten Rails](Rail-options#shorten-rails)
@@ -42,7 +43,9 @@ If you want to execute them in a **different order**, you must do it in differen
 
 There are also [miscellaneous options](Miscellaneous-Options) which do not fit anywhere:
 
+* [Start with empty data](Miscellaneous-Options#start-with-empty-data) (instead of read from the clipboard)
 * [Use Original JSON](Miscellaneous-Options#use-original-json) (so you don't have to undo/copy again for trying different parameters)
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
+* [Mirror operations for the left hand](Miscellaneous-Options#mirror-operations-for-left-hand) (works on most things, including spirals/spikes)
 
-Note that this wiki may be incomplete (Last updated for Version 1.0.0), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 1.1.1), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
