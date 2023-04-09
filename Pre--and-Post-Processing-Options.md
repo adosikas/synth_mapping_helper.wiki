@@ -64,7 +64,7 @@ Changes all walls to the given type, see the glossary for the [wall type names](
 
 When you specify multiple types, it cycles through them over and over, allowing you to make repeating patterns. Ie `-n wall_left center wall_right center` will result in `wall_left center wall_right center wall_left center wall_right center ...`.
 
-## Spawn Objects
+## Spawn Object
 
 `--spawn <type>` and optionally `--spawn-location=x,y,t` (defaults to 0,0,0)
 
