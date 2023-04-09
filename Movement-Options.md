@@ -70,6 +70,17 @@ Technical note: This is implemented as `result = dot_product(input, rotation_mat
 * Rotate 15 degrees counterclockwise around the bottom right corner: `--rotate=45 --pivot=8,-6,0`
 * Rotate rail/wall by 180 degrees around itself: `--rotate=180 --relative`
 
+## Wall-Rotate
+
+`--wall-rotate=<degrees>`
+
+You may want to decouple the wall rotation from the overall pattern rotation, which this allows you to do.  
+The wall rotation is applied after the regular rotation.
+
+### Examples
+* Rotate walls by 9 degrees around itself: `--wall-rotate=90` (equivalent to `--filter=walls --rotate=90 --relative`)
+* Rotate pattern by 30 degrees, but keep the wall orientation: `--rotate=30 --wall-rotate=-30`
+
 ## Offset
 
 `-o<x,y,t>` or `--offset=<x,y,t>`
@@ -104,7 +115,8 @@ Technical note: This is implemented as `result = input + normalize(input) * outs
 
 ## Stacking
 
-`-c<count>` or `--stack-count=<count>` (also requires offset in time)
+`-c<count>` / `--stack-count=<count>`  
+or `--stack-duration=<beats>` / `--stack-duration=<seconds>s`
 
 While by default the objects would be moved to the new positions, stacking instead creates a number of copies. This is an extremely powerful tool and can create complex patterns extremely fast.
 
@@ -157,4 +169,29 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 |Input|Result|
 |---|---|
 |![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
+
+## Autostacking
+
+`--autostack` or `--autostack=<mode>`
+
+Instead of manually specifying offset, rotation, etc, you can let the tool determine this by itself based on the first pair of objects in the selection (before filtering).  
+
+The following modes are supported:
+
+* `OFFSET` (default): this just looks at the positions and continues in a straight line, leading to linear patterns
+* `SPIRAL` (only possible if the detected pair is walls): Attempts to find a pivot point such that wall rotation lines up with position rotation. This typically leads to spiral patterns
+* `OUTSET`: instead of looking at absolute position, this looks at distance and direction from center (or pivot) and continues that, typically leading to cylindrical and conic patterns
+* `SCALE`: similar to `OUTSET`, but instead of using the absolute change in distance, uses the relative change. This results in exponentially expanding funnels, so avoid using with large changes
+
+### Examples
+
+* Continue the pattern for a full beat: `--autostack <mode> --stack-duration=1`
+
+|Mode|Result|
+|---|---|
+|<input>|![input](https://user-images.githubusercontent.com/3721366/230789295-73495226-0eef-4a36-b2f4-f3c1b82fe042.png)|
+|`OFFSET`|![OFFSET](https://user-images.githubusercontent.com/3721366/230789279-dfb1f314-2342-4654-bc51-f634c9c2f1a2.png)|
+|`SPIRAL`|![SPIRAL](https://user-images.githubusercontent.com/3721366/230789243-71f5ce83-6ab0-4074-bdab-308db27bcd1d.png)|
+|`OUTSET`|![OUTSET](https://user-images.githubusercontent.com/3721366/230789198-fd8880d7-f502-46ad-92a1-65d68cb806e0.png)|
+|`SCALE`|![SCALE](https://user-images.githubusercontent.com/3721366/230789222-1ab3a144-38b2-4b7b-88b5-9af856d8bebb.png)|
 
