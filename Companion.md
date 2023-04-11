@@ -48,6 +48,18 @@ The bottom plot shows the state for each wall. Each wall type has its own row in
 > Note that the 50 ms delay is **not** perfect. First of all this assumes that all quest players will have wall density at the maximum, and also there appears to be some rounding errors (?), making walls with 45-55 ms delay show up on quest seemingly randomly.  
 Further research is needed here for a more accurate classification, feel free to [create an Issue](https://github.com/adosikas/synth_mapping_helper/issues/new) if you have information to share.
 
+# Heatmap Tab
+
+![heatmap](https://user-images.githubusercontent.com/3721366/231272050-1c73c2fc-6dd6-4a1f-af65-22d5f0543ebc.png)
+
+This shows you the heatmap of positions for the four different note types, as well as the average position (the `x`).
+
+You can configure this via these command line options (you may add them to call the smh_companion.bat):
+
+* `--interpolation=1/16` changes the number of positions per beat. If you have fast rails, you want to increase this to avoid "skipping" in the heatmap
+* `--heatmap-bin-count=5` changes the number of bins per grid square, leading to "more pixels".
+* `--heatmap-norm-power=0.6` modifies the curve used to calculate the color from the density. You can use this to make rare positions more or less visible compared to often used positions.
+
 # AutoReload
 
 The companion automatically detects when you save the map in the editor and updates the plots when AutoReload is enabled.  
