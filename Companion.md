@@ -56,7 +56,7 @@ This shows you the heatmap of positions for the four different note types, as we
 
 You can configure this via these command line options (you may add them to call the smh_companion.bat):
 
-* `--interpolation=1/16` changes the number of positions per beat. If you have fast rails, you want to increase this to avoid "skipping" in the heatmap
+* `--interpolation=1/16` changes the number of positions per beat. If you have fast rails, may you want to increase this to avoid "skipping" in the heatmap (like in the screenshot above for the green plot)
 * `--heatmap-bin-count=5` changes the number of bins per grid square, leading to "more pixels".
 * `--heatmap-norm-power=0.6` modifies the curve used to calculate the color from the density. You can use this to make rare positions more or less visible compared to often used positions.
 
