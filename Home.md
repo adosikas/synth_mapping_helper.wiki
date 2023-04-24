@@ -49,4 +49,4 @@ There are also [miscellaneous options](Miscellaneous-Options) which do not fit a
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
 * [Mirror operations for the left hand](Miscellaneous-Options#mirror-operations-for-left-hand) (works on most things, including spirals/spikes)
 
-Note that this wiki may be incomplete (Last updated for Version 1.1.1), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 1.2.1), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
