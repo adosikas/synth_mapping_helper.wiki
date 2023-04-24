@@ -81,6 +81,24 @@ These operations are done **after** other operations, ie after both [Rail](Rail-
 
 Note that the order of operation is always as they are listed here, regardless in which order you specify them. If you want a different order or run a single operation multiple times, you need to run the tool multiple times, or use multiple lines in a action.txt preset file.
 
+## Create parallel patterns
+
+`--parallels=<distance>`
+
+This will create parallel patterns from the input. When the distance is negative, creates crossovers. A distance of 0 simply duplicates.
+
+Left and right hand are copied and moved over by the distance and specials are split into two notes/rails.
+
+Note that if your input contains **multiple notes at the same time** (which you may want to therefore **avoid**), the following priority is used for the output:
+
+* Original note from the input (lowest priority, gets overwritten by everything else)
+* Parallel note from the other hand 
+* Split single-handed special
+* Split two-handed special (highest priority, overwrites everything else)
+
+In practice, this means if your input has notes for both hands in the same time (even if one is a rail head), those will get overwritten by the parallel of the **other hand**, so they effectively appear to swap places (plus some offset).
+
+
 ## Split Rails
 
 `--split-rails`
