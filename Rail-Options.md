@@ -14,7 +14,9 @@ Or: `--interpolate-linear=<segment interval>`
 
 Places intermediate notes along the rail with the given spacing, which replaces the current nodes
 
-Regular `--interpolate` places the nodes along a spline that roughly matches the rail shape. In the future this may follow the rail more closely.
+Regular `--interpolate` places the nodes along a spline that roughly matches the rail shape.
+
+> Technical Note: Currently ["Piecewise Cubic Hermite Interpolating Polynomial" interpolation](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.pchip_interpolate.html) is used, which in testing looked close enough. If you know a better way, let me know.
 
 With `--interpolate-linear` the positions are placed along straight lines connecting the existing nodes. 
 
