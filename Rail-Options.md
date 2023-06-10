@@ -16,7 +16,7 @@ Places intermediate notes along the rail with the given spacing, which replaces 
 
 Regular `--interpolate` places the nodes along a spline that roughly matches the rail shape.
 
-> Technical Note: Currently ["Piecewise Cubic Hermite Interpolating Polynomials"](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.pchip_interpolate.html) are used, which in testing looked close enough. If you know a better way, let me know.
+> Technical Note: Currently ["Piecewise Cubic Hermite Interpolating Polynomials"](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.pchip_interpolate.html) are used independently for X and Y, which in testing looked close enough. If you know a better way, let me know.
 
 With `--interpolate-linear` the positions are placed along straight lines connecting the existing nodes. 
 
