@@ -156,7 +156,7 @@ Note that the walls both rotate and move in/outward with the rail, aligned to th
 
 ## Random Offset
 
-`--random-offset=<min_x>:<max_x>,<min_y>:<max_y>` or `--random-offset=<max_x>,<max_y>`
+`--offset-random=<min_x>:<max_x>,<min_y>:<max_y>` or `--offset-random=<max_x>,<max_y>`
 
 This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
 This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
@@ -164,7 +164,7 @@ This offset is either generated **once** (not for each individual object) when n
 Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
 ### Examples
-* Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--random-offset=20,0:5 --offset=0,0,1/4 --stack-count=32`
+* Creates 32 additional copies (so there will be 33 patterns in total), which move 1/4 of a beat later per stack and are randomly distributed between -20 and +20 in X and 0 and +5 in Y (see the following images): `--offset-random=20,0:5 --offset=0,0,1/4 --stack-count=32`
 
 |Input|Result|
 |---|---|
