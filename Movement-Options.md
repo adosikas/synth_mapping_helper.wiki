@@ -185,6 +185,8 @@ When specified multiple times, it will "fairly" choose one of the areas (based o
 
 Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add rotate(stacked, random_angle) to output`
 
+### Examples
+
 * Randomly rotate something while stacking, either close to horizontally or close to vertically (0°±10° or 90°±10°): `--rotate-random=-10:+10 --rotate-random=80:100 --offset=0,0,1/4 --stack-count=32`
 
 ## Autostacking
