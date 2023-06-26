@@ -156,10 +156,12 @@ Note that the walls both rotate and move in/outward with the rail, aligned to th
 
 ## Random Offset
 
-`--offset-random=<min_x>:<max_x>,<min_y>:<max_y>` or `--offset-random=<max_x>,<max_y>`
+`--offset-random=<min_x>:<max_x>,<min_y>:<max_y>` or `--offset-random=<max_x>,<max_y>` (can be given **multiple** times in the same command)
 
-This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.  
+This generates a random offset between the specified minimum and maximum for X and Y (evenly distributed). When no minimum is specified, the negative maximum is used.
 This offset is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+When specified multiple times, it will "fairly" choose one of the areas (based on their size) to pick the offset.
 
 Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add (stacked + random_offset) to output`
 
@@ -169,6 +171,21 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 |Input|Result|
 |---|---|
 |![pre](https://user-images.githubusercontent.com/3721366/196007019-b2c1a376-20d6-4dfb-8895-da760aac01ed.png)|![post](https://user-images.githubusercontent.com/3721366/196007023-28aa0f80-4e0d-4923-be7c-cf49b4d7cbd6.png)|
+
+* Randomly stack something on either side of the playspace (start with a centered pattern, randomly offset it -20 to -10 or +10 to +20): `--offset-random=-20:-10,0 --offset-random=10:20,0 --offset=0,0,1/4 --stack-count=32`
+
+## Random Rotation
+
+`--rotate-random=<min_ang>:<max_ang>`  or `--rotate-random=<max_ang>` (can be given **multiple** times in the same command)
+
+This generates a random angle between the specified minimum and maximum (evenly distributed). When no minimum is specified, the negative maximum is used.
+This angle is either generated **once** (not for each individual object) when not stacking or once per stacked copy **after** stacking and **without** affecting the *following* stacks.
+
+When specified multiple times, it will "fairly" choose one of the areas (based on their size) to pick the offset.
+
+Technical note: This is implemented as `stacked = do_movement(stacked or initial_input), add rotate(stacked, random_angle) to output`
+
+* Randomly rotate something while stacking, either close to horizontally or close to vertically (0°±10° or 90°±10°): `--rotate-random=-10:+10 --rotate-random=80:100 --offset=0,0,1/4 --stack-count=32`
 
 ## Autostacking
 
