@@ -32,8 +32,10 @@ These options are supported **in the order they are listed** (alternative below)
         * Can also be used to fix the positions of walls being different between editor and game
     * [Outset](Movement-options#outset)
     * [Stacking](Movement-options#stacking) (aka cloning/tiling)
+    * [Autostacking](Movement-options#autostacking)
     * [Following Notes](Movement-options#following-notes) (eg. stacking wall art along to the notes/rails)
     * [Random Offset](Movement-options#random-offset)
+    * [Random Rotation](Movement-options#random-rotation)
 4) [Post-Processing](Pre--and-Post-Processing-Options#post-processing-options)
     * [Create parallel patterns](Pre--and-Post-Processing-Options#create-parallel-patterns)
     * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
@@ -49,4 +51,4 @@ There are also [miscellaneous options](Miscellaneous-Options) which do not fit a
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
 * [Mirror operations for the left hand](Miscellaneous-Options#mirror-operations-for-left-hand) (works on most things, including spirals/spikes)
 
-Note that this wiki may be incomplete (Last updated for Version 1.2.1), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 1.2.3), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
