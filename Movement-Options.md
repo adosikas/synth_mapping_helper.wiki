@@ -154,6 +154,31 @@ Note that the walls both rotate and move in/outward with the rail, aligned to th
 |---|---|---|
 |![input](https://user-images.githubusercontent.com/3721366/198910449-f17dc001-5056-4581-858f-7f723c0fe4e8.png)|![offset](https://user-images.githubusercontent.com/3721366/198910455-506c2f3d-5c01-4a1d-9ccc-be43ee322406.png)|![rotate](https://user-images.githubusercontent.com/3721366/198910457-bf1a21ce-5766-4f6c-9e46-591702c3e502.png)|
 
+## Autostacking
+
+`--autostack` or `--autostack=<mode>`
+
+Instead of manually specifying offset, rotation, etc, you can let the tool determine this by itself based on the first pair of objects in the selection (before filtering). Values that are not calculated can also be specified manually if you are feeling fancy (may result in weird results tho).
+
+The following modes are supported:
+
+* `OFFSET` (default): this just looks at the positions and continues in a straight line, leading to linear patterns.  
+  Calculates: offset, wall-rotate
+* `SPIRAL` (only possible if the detected pair is walls): Attempts to find a pivot point such that wall rotation lines up with position rotation. This typically leads to perfectly cylindrical spiral patterns.  
+  Calculates: offset, pivot, rotation
+* `OUTSET`: instead of looking at absolute position, this looks at distance and direction from center (or pivot) and continues that, typically leading to conical patterns (ie *expanding* spirals).  
+  Calculates: offset, outset, rotate, wall-rotate
+* `SCALE`: similar to `OUTSET`, but instead of using the absolute change in distance, uses the relative change. This results in exponentially expanding funnels, so avoid using with large changes.  
+  Calculates: offset, scale, wall-rotate
+
+### Examples
+
+* Continue the pattern for a full beat: `--autostack <mode> --stack-duration=1`
+
+|_Input_|`OFFSET`|`SPIRAL`|`OUTSET`|`SCALE`|
+|---|---|---|---|---|
+|![input](https://user-images.githubusercontent.com/3721366/230789295-73495226-0eef-4a36-b2f4-f3c1b82fe042.png)|![OFFSET](https://user-images.githubusercontent.com/3721366/230789279-dfb1f314-2342-4654-bc51-f634c9c2f1a2.png)|![SPIRAL](https://user-images.githubusercontent.com/3721366/230789243-71f5ce83-6ab0-4074-bdab-308db27bcd1d.png)|![OUTSET](https://user-images.githubusercontent.com/3721366/230789198-fd8880d7-f502-46ad-92a1-65d68cb806e0.png)|![SCALE](https://user-images.githubusercontent.com/3721366/230789222-1ab3a144-38b2-4b7b-88b5-9af856d8bebb.png)|
+
 ## Random Offset
 
 `--offset-random=<min_x>:<max_x>,<min_y>:<max_y>` or `--offset-random=<max_x>,<max_y>` (can be given **multiple** times in the same command)
@@ -188,29 +213,4 @@ Technical note: This is implemented as `stacked = do_movement(stacked or initial
 ### Examples
 
 * Randomly rotate something while stacking, either close to horizontally or close to vertically (0°±10° or 90°±10°): `--rotate-random=-10:+10 --rotate-random=80:100 --offset=0,0,1/4 --stack-count=32`
-
-## Autostacking
-
-`--autostack` or `--autostack=<mode>`
-
-Instead of manually specifying offset, rotation, etc, you can let the tool determine this by itself based on the first pair of objects in the selection (before filtering). Values that are not calculated can also be specified manually if you are feeling fancy (may result in weird results tho).
-
-The following modes are supported:
-
-* `OFFSET` (default): this just looks at the positions and continues in a straight line, leading to linear patterns.  
-  Calculates: offset, wall-rotate
-* `SPIRAL` (only possible if the detected pair is walls): Attempts to find a pivot point such that wall rotation lines up with position rotation. This typically leads to perfectly cylindrical spiral patterns.  
-  Calculates: offset, pivot, rotation
-* `OUTSET`: instead of looking at absolute position, this looks at distance and direction from center (or pivot) and continues that, typically leading to conical patterns (ie *expanding* spirals).  
-  Calculates: offset, outset, rotate, wall-rotate
-* `SCALE`: similar to `OUTSET`, but instead of using the absolute change in distance, uses the relative change. This results in exponentially expanding funnels, so avoid using with large changes.  
-  Calculates: offset, scale, wall-rotate
-
-### Examples
-
-* Continue the pattern for a full beat: `--autostack <mode> --stack-duration=1`
-
-|_Input_|`OFFSET`|`SPIRAL`|`OUTSET`|`SCALE`|
-|---|---|---|---|---|
-|![input](https://user-images.githubusercontent.com/3721366/230789295-73495226-0eef-4a36-b2f4-f3c1b82fe042.png)|![OFFSET](https://user-images.githubusercontent.com/3721366/230789279-dfb1f314-2342-4654-bc51-f634c9c2f1a2.png)|![SPIRAL](https://user-images.githubusercontent.com/3721366/230789243-71f5ce83-6ab0-4074-bdab-308db27bcd1d.png)|![OUTSET](https://user-images.githubusercontent.com/3721366/230789198-fd8880d7-f502-46ad-92a1-65d68cb806e0.png)|![SCALE](https://user-images.githubusercontent.com/3721366/230789222-1ab3a144-38b2-4b7b-88b5-9af856d8bebb.png)|
 
