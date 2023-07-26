@@ -1,5 +1,7 @@
 # Installation
 
+> NOTE: This is tested with the beta version of the beatmap editor only. The non-beta version will still work for most stuff tho.
+
 ## Installing Python
 
 The easiest way is installing Python 3.10 directly from the Microsoft Store:
