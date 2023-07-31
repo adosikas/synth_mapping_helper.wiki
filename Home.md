@@ -40,6 +40,7 @@ These options are supported **in the order they are listed** (alternative below)
     * [Create parallel patterns](Pre--and-Post-Processing-Options#create-parallel-patterns)
     * [Split Rails](Pre--and-Post-Processing-Options#split-rails)
     * [Convert Rails Into Single Notes](Pre--and-Post-Processing-Options#convert-rails-into-single-notes)
+    * [Snap Single Notes to Rails](Pre--and-Post-Processing-Options#snap-single-notes-to-rails)
     * [Keep Selection Alignment](Pre--and-Post-Processing-Options#keep-selection-alignment) (else selection start snaps to first note/wall)
 
 If you want to execute them in a **different order**, you must do it in different commands (ie different lines in an action file).
@@ -51,4 +52,4 @@ There are also [miscellaneous options](Miscellaneous-Options) which do not fit a
 * [Filtering](Miscellaneous-Options#filtering) (most options can be applied to specific note/wall types only)
 * [Mirror operations for the left hand](Miscellaneous-Options#mirror-operations-for-left-hand) (works on most things, including spirals/spikes)
 
-Note that this wiki may be incomplete (Last updated for Version 1.2.3), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
+Note that this wiki may be incomplete (Last updated for Version 1.3.0), and you may need to refer to the help command (`show_help.bat` or `-h` parameter) for more up-to-date information.
