@@ -113,6 +113,12 @@ This is the inverse of the [`--merge-rails` pre-processing option](#merge-rails)
 
 When `keep_rail` is not given or 0, this will replace rails with single notes at every rail node. When `keep_rail` is 1, the rail will not be deleted.
 
+## Snap Single Notes to Rails
+
+`--snap-singles-to-rail`
+
+Does exactly what it sounds like.
+
 ## Keep Selection Alignment
 
 `--keep-alignment`
