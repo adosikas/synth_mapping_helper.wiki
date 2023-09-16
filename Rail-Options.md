@@ -23,7 +23,7 @@ This option is less useful on its own and mainly for use with `--spiral` and `--
 ### Example
 
 * Place nodes every 1/64 of a measure: `--interpolate=1/64`  
-The first 1/64 of the green rail was removed for visibility. Note that there are larger difference with sharper curves.
+The first 1/64 of the green rail was removed for visibility.
 * Place nodes every 1/5 of a measure: `--interpolate-linear=1/5`  
 Note how the first and last part of the output rail (green) follow a straight line between the original nodes (blue)
 
