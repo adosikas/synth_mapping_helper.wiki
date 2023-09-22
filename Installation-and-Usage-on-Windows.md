@@ -4,16 +4,16 @@
 
 ## Installing Python
 
-The easiest way is installing Python 3.10 directly from the Microsoft Store:
+The easiest way is installing Python directly from the Microsoft Store:
 
-1. Open https://apps.microsoft.com/store/detail/python-310/9PJPW5LDXLZ5
+1. Open https://apps.microsoft.com/store/search?publisher=Python%20Software%20Foundation and select the latest version 
 2. Click the button to open the Store App
 3. Then click the download button in window that opened
 4. When done you can close the tab and the Store App
 
 ![illustration of which buttons to click](https://user-images.githubusercontent.com/3721366/196035592-bbacfbb0-e0fd-4edf-a1b9-137671b9f1d3.png)
 
-If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.9 .
+If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.10 .
 
 ## Installing or updating this tool
 
