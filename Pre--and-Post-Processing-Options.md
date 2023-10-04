@@ -11,7 +11,7 @@ All operations support [filtering options](Miscellaneous-options#filtering) to a
 `-b<bpm>` or `--bpm=<bpm>`
 
 Rescales the position of everything to match the new BPM without affecting the timing. If a pattern was 1 second long before, it will be 1 second long afterwards, no matter what the BPM was or changed to.  
-Note that everything will still be rounded 1/64 to ensure the editor can work correctly. Avoid changing BPM of sections multiple times as errors from this may add up.
+Note that everything will still be rounded 1/192 to ensure the editor can work correctly. Avoid changing BPM of sections multiple times as errors from this may add up.
 
 This is useful if you have a song that switches BPM somewhere, so you can map each section at the correct BPM and then paste them together.
 
