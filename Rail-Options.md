@@ -48,7 +48,8 @@ The position will be interpolated between the closest nodes, when there isn't on
 
 `--spiral=<nodes_per_rot>` and optionally `--radius=<radius>` (default 1) and/or `--start-angle=<start_angle>` (default 0°, ie right of start)
 
-> **GUI**: `nodes_per_rot` is now specified as angle in the GUI. So if wanted 2 nodes per rotation, use Angle=180 (360/2 = 180)
+> **GUI**: `nodes_per_rot` is now specified as angle in the GUI.  
+So if want 2 nodes per rotation, use Angle=180 (360/2 = 180)
 
 This creates a spiral around the original rail. For this, each node of the rail (use --interpolate to create evenly spaced ones) is moved outwards by `radius`, rotating around the rail such that a full rotation is completed in `nodes_per_rot` nodes.  
 By default starts to the right (`start_angle`=0) and rotates counterclockwise (positive `nodes_per_rot`, use negative for clockwise).
@@ -74,7 +75,8 @@ Note how the zigzag slowly rotates counterclockwise, since just below 2 nodes wo
 
 `--spikes=<nodes_per_rot>` and optionally `--radius=<radius>`, `--start-angle=<start_angle>` and/or `--spike-width=<width>` (default=1/32)
 
-> **GUI**: `nodes_per_rot` is now specified as angle in the GUI. So if wanted 2 nodes per rotation, use Angle=180 (360/2 = 180)
+> **GUI**: `nodes_per_rot` is now specified as angle in the GUI.
+So if want 2 nodes per rotation, use Angle=180 (360/2 = 180)
 
 Turns each node into a triplet of nodes, to produce ["Spike" or "Buzz" Rails](Glossary#spikebuzz-rails).  
 This behaves similar to spiral in regards to the input with one exception: When `nodes_per_rot` is 0, the angles are determined completely randomly.  
