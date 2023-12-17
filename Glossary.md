@@ -82,4 +82,6 @@ Technical Note: The game considers the wall positions to be such that a position
 
 ## Lights / Effects / Bookmarks
 
-Currently not supported - the output will **not** contain any, even if the input contained them.
+Supported and can be moved/scaled in time. There obviously is no XY position.
+
+Bookmarks are only supported when dealing a with `.synth` File directly, as they are not contained in the editor clipboard format.
