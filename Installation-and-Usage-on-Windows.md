@@ -15,7 +15,7 @@ The easiest way is installing Python directly from the Microsoft Store:
 
 If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.10 .
 
-## Installing or updating this tool
+## Installing or updating
 
 1. Go to the [releases page](https://github.com/adosikas/synth_mapping_helper/releases) and download the latest `install.bat`
 2. Place it anywhere convenient (does not matter where).
