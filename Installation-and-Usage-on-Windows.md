@@ -4,9 +4,9 @@
 
 ## Installing Python
 
-The easiest way is installing Python directly from the Microsoft Store:
+The easiest way is installing Python directly from the [Microsoft Store](https://apps.microsoft.com):
 
-1. Search for Python and select the latest version by "Python Software Foundation" ([3.12 as of June 2024](https://apps.microsoft.com/detail/9ncvdn91xzqp?hl=en-us&gl=US))
+1. [Search for Python](https://apps.microsoft.com/search?query=python&hl=en-us&gl=US&department=Apps) and select the latest version by "Python Software Foundation" ([3.12 as of June 2024](https://apps.microsoft.com/detail/9ncvdn91xzqp?hl=en-us&gl=US))
 2. Click the button to open the Store App
 3. Then click the download button in window that opened
 4. When done you can close the tab and the Store App
