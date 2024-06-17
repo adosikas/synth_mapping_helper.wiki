@@ -17,7 +17,7 @@ If you are installing Python another way (ie from https://www.python.org/downloa
 
 ## Installing or updating this tool
 
-1. Go to the [releases page](https://github.com/adosikas/synth_mapping_helper/releases) and download the latest `install.bat` and `start_gui.bat`
+1. Go to the [releases page](https://github.com/adosikas/synth_mapping_helper/releases) and download the latest `install.bat` and `start_gui_beta.bat`
 2. Place it anywhere convenient (does not matter where).
 3. Double click `install.bat` to install the latest version of this tool and all required libraries
 4. Windows now may warn you about files from untrusted sources. Feel free to open the file with a text editor to ensure it doesn't contain anything malicious, then click on "**More Info**" to show the "**Run anyway**" button.
@@ -26,7 +26,7 @@ If you are installing Python another way (ie from https://www.python.org/downloa
 
 ## Opening GUI
 
-Just double-click the `start_gui.bat`.
+Just double-click the `start_gui_beta.bat`. Once again, the first time you will get the "untrusted source" warning (see above).
 
 This will open a black console window showing the log (this is important if something goes wrong). Don't close this window, as it works as "server" for the GUI.
 
