@@ -1,6 +1,6 @@
 # Installation
 
-> NOTE: This is primarily tested with the alpha version of the beatmap editor. The beta/ or release version will still work for most stuff tho.
+> NOTE: This is primarily tested with the alpha version of the beatmap editor. The beta or release version will still work for most stuff tho.
 
 ## Installing Python
 
