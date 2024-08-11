@@ -23,11 +23,11 @@ If you are installing Python another way (ie from https://www.python.org/downloa
 4. Windows now may warn you about files from untrusted sources. Feel free to open the file with a text editor to ensure it doesn't contain anything malicious, then click on "**More Info**" to show the "**Run anyway**" button.
   This should happen once for every `.bat` file.
 5. A black console window will open briefly while it is downloading and installing everything
-6. Download the `start_gui_beta.bat` and place it anywhere convenient (does not matter where).
+6. Download the `smh_gui.bat` and place it anywhere convenient (does not matter where).
 
 ## Opening GUI
 
-Just double-click the `start_gui_beta.bat`. Once again, the first time you will get the "untrusted source" warning (see above).
+Just double-click the `smh_gui.bat`. Once again, the first time you will get the "untrusted source" warning (see above).
 
 This will open a black console window showing the log (this is important if something goes wrong). Don't close this window, as it works as "server" for the GUI.
 
