@@ -6,15 +6,15 @@ Only follow the steps below if you want to tinker or want to use a custom `.py` 
 
 ---
 
-# Manual Installation
+# Python package installation
 
-> NOTE: This is primarily tested with the alpha version of the beatmap editor. The beta or release version will still work for most stuff tho.
+This installs SMH for your user, such that you can run `.py` scripts that import SMH functionality (such as the [example scripts](https://github.com/adosikas/synth_mapping_helper/tree/main/example_scripts) ).
 
 ## Installing Python
 
 The easiest way is installing Python directly from the [Microsoft Store](https://apps.microsoft.com):
 
-1. [Search for Python](https://apps.microsoft.com/search?query=python+software+foundation&department=Apps) and select the latest version by "Python Software Foundation" ([3.12 as of June 2024](https://apps.microsoft.com/detail/9ncvdn91xzqp?hl=en-us&gl=US))
+1. [Search for Python](https://apps.microsoft.com/search?query=python+software+foundation&department=Apps) and select the latest version by "Python Software Foundation" ([3.12 as of June 2024](https://apps.microsoft.com/detail/9ncvdn91xzqp))
 2. Click the button to open the Store App
 3. Then click the download button in window that opened
 4. When done you can close the tab and the Store App
