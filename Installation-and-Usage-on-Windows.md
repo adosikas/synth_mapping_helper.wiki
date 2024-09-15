@@ -1,6 +1,7 @@
 # Windows .exe
 
-As of version v1.5.0, the releases contain a `smh-gui_{version}.exe` which should work out of the box, without installation.
+## As of version v1.5.0, the releases contain a `smh-gui_{version}.exe` which should work out of the box, without installation.
+
 Only follow the steps below if you want to tinker or want to use a custom `.py` script.
 
 ---
