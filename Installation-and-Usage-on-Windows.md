@@ -1,4 +1,11 @@
-# Installation
+# Windows .exe
+
+As of version v1.5.0, the releases contain a `smh-gui_{version}.exe` which should work out of the box, without installation.
+Only follow the steps below if you want to tinker or want to use a custom `.py` script.
+
+---
+
+# Manual Installation
 
 > NOTE: This is primarily tested with the alpha version of the beatmap editor. The beta or release version will still work for most stuff tho.
 
