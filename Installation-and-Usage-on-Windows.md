@@ -21,7 +21,7 @@ The easiest way is installing Python directly from the [Microsoft Store](https:/
 
 ![illustration of which buttons to click](https://user-images.githubusercontent.com/3721366/196035592-bbacfbb0-e0fd-4edf-a1b9-137671b9f1d3.png)
 
-If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.10 .
+If you are installing Python another way (ie from https://www.python.org/downloads/windows/), or already have it installed, ensure you have at least version 3.11 .
 
 ## Installing or updating
 
