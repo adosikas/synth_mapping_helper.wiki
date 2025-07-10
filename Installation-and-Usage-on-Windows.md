@@ -14,7 +14,7 @@ This installs SMH for your user, such that you can run `.py` scripts that import
 
 The easiest way is installing Python directly from the [Microsoft Store](https://apps.microsoft.com):
 
-1. [Search for Python](https://apps.microsoft.com/search?query=python+software+foundation&department=Apps) and select the latest version by "Python Software Foundation" ([3.13 as of Juli 2025](https://apps.microsoft.com/detail/9pnrbtzxmb4z))
+1. [Search for Python](https://apps.microsoft.com/search?query=python+software+foundation&department=Apps) and select the latest version by "Python Software Foundation" ([3.13 as of July 2025](https://apps.microsoft.com/detail/9pnrbtzxmb4z))
 2. Click the button to open the Store App
 3. Then click the download button in window that opened
 4. When done you can close the tab and the Store App
